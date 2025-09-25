@@ -1,0 +1,8 @@
+rootProject.name = 'Gredle'
+include 'db'
+include 'service'
+include 'api'
+include 'db'
+include 'service'
+include 'api'
+
